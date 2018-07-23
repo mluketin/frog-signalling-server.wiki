@@ -1,0 +1,1 @@
+Utils class contains functions that are independent from the server's logic. In this case there is only one such function called randomString(len). It creates and returns a random digits string. Size of the string is equal to the argument of the function. This function is used in the server.js when client sends a roomId message.
